@@ -1,7 +1,77 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Raynbow-Ink | Art, Narrative, Motion</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head><body>
-<header><a class="brand" href="#home">RAYNBOW-INK</a><nav aria-label="Main navigation"><a href="#work">Artwork</a><a href="#projects">Projects</a><a href="#sketchbook">Sketchbook</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
-<main id="home"><section class="hero" aria-label="Introduction"><div class="art" aria-hidden="true"><div class="shot one"></div><div class="shot two"></div><div class="shot three"></div></div><div class="shade"></div><div class="hero-copy"><p class="eyebrow">Independent creative portfolio / 01</p><h1>Raynbow-Ink<span>.</span></h1><p>Art. Narrative. Motion.</p><a class="action" href="#work">Explore the work ↓</a></div><button id="motion" hidden>Pause motion</button><span class="frame">FIG. 01 / OPENING SEQUENCE</span></section>
-<section id="work" class="section"><p class="eyebrow">01 / Selected artwork</p><h2>Stories in images.</h2><div class="gallery"><article><div class="placeholder">01 / Artwork</div><h3>Illustration</h3></article><article><div class="placeholder">02 / Artwork</div><h3>Character design</h3></article><article><div class="placeholder">03 / Artwork</div><h3>Environments</h3></article></div></section>
-<section id="projects" class="section"><p class="eyebrow">02 / Productions</p><h2>From idea to story.</h2><p>Dedicated project showcases for manga, storyboarding and animation.</p></section>
-<section id="sketchbook" class="section sketch"><p class="eyebrow">03 / Working notes</p><h2>Behind the lines.</h2><p>Studies, experiments and the process behind finished work.</p></section>
-<section id="about" class="section"><p class="eyebrow">04 / Artist</p><h2>About Raynbow-Ink.</h2><p>Independent artist and visual storyteller.</p></section><section id="contact" class="section"><p class="eyebrow">05 / Contact</p><h2>Get in touch.</h2><p>Business contact details to be added.</p></section></main><footer>© Raynbow-Ink <a href="#home">Back to top ↑</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Raynbow-Ink, independent artist and visual storyteller. Illustration, visual development, manga and motion.">
+  <meta name="theme-color" content="#151514">
+  <title>Raynbow-Ink | Art, Narrative, Motion</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="home">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="Raynbow-Ink home"><span class="brand-mark" aria-hidden="true">R<span>.</span></span> RAYNBOW-INK</a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Artwork</a><a href="#projects">Projects</a><a href="#sketchbook">Sketchbook</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="accent-dot"></span> Independent creative portfolio</p>
+        <h1 id="hero-title">Raynbow<br>Ink<span>.</span></h1>
+        <p class="hero-tagline">Art. Narrative. Motion.</p>
+        <p class="intro">Illustration, visual development and storytelling through images.</p>
+        <a class="primary-link" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-media">
+        <div class="hero-frame art-slot" id="hero-frame">
+          <div class="slot-label" aria-hidden="true"><span class="slot-cross">+</span><span>Featured artwork</span><small>Sketch / Development / Final</small></div>
+          <!-- Keep these filenames, or change the data-src values to your own artwork. -->
+          <img class="hero-shot" data-src="assets/intro/01-sketch.jpg" alt="Featured artwork, initial sketch" hidden>
+          <img class="hero-shot" data-src="assets/intro/02-development.jpg" alt="Featured artwork, development stage" hidden>
+          <img class="hero-shot" data-src="assets/intro/03-finished.jpg" alt="Featured artwork, finished piece" hidden>
+        </div>
+        <div class="media-caption"><span class="micro">Fig. 01 / Featured work</span><button id="motion" type="button" hidden>Pause motion</button><span id="frame-count" class="micro">01 / 03</span></div>
+      </div>
+    </section>
+    <section id="work" class="shell section" aria-labelledby="work-title">
+      <div class="section-heading"><div><p class="eyebrow">01 / Portfolio</p><h2 id="work-title">Selected artwork<span>.</span></h2></div><p class="section-note">Illustration &amp; visual development</p></div>
+      <div class="gallery">
+        <article class="work-card">
+          <div class="art-slot work-media"><div class="slot-label" aria-hidden="true"><span class="slot-cross">+</span><span>Illustration</span></div><img data-src="assets/work/illustration.jpg" alt="Selected illustration" hidden loading="lazy"></div>
+          <div class="card-caption"><h3>Illustration</h3><span class="micro">01</span></div>
+        </article>
+        <article class="work-card">
+          <div class="art-slot work-media"><div class="slot-label" aria-hidden="true"><span class="slot-cross">+</span><span>Character design</span></div><img data-src="assets/work/character-design.jpg" alt="Character design artwork" hidden loading="lazy"></div>
+          <div class="card-caption"><h3>Character design</h3><span class="micro">02</span></div>
+        </article>
+        <article class="work-card">
+          <div class="art-slot work-media"><div class="slot-label" aria-hidden="true"><span class="slot-cross">+</span><span>Environments</span></div><img data-src="assets/work/environments.jpg" alt="Environment artwork" hidden loading="lazy"></div>
+          <div class="card-caption"><h3>Environments</h3><span class="micro">03</span></div>
+        </article>
+      </div>
+    </section>
+    <section id="projects" class="shell section" aria-labelledby="projects-title">
+      <div class="section-heading"><div><p class="eyebrow">02 / Productions</p><h2 id="projects-title">From idea to story<span>.</span></h2></div><p class="section-note">Manga, storyboarding &amp; animation</p></div>
+      <div class="project-grid">
+        <article class="work-card"><div class="art-slot project-media"><div class="slot-label" aria-hidden="true"><span class="slot-cross">+</span><span>Project artwork</span></div><img data-src="assets/projects/narrative.jpg" alt="Narrative project artwork" hidden loading="lazy"></div><div class="card-caption"><h3>Narrative projects</h3><span class="micro">Manga / Comics</span></div></article>
+        <article class="work-card"><div class="art-slot project-media"><div class="slot-label" aria-hidden="true"><span class="slot-cross">+</span><span>Project artwork</span></div><img data-src="assets/projects/motion.jpg" alt="Animation and storyboard project artwork" hidden loading="lazy"></div><div class="card-caption"><h3>Motion &amp; storyboards</h3><span class="micro">Animation</span></div></article>
+      </div>
+    </section>
+    <section id="sketchbook" class="shell section sketchbook" aria-labelledby="sketch-title">
+      <div class="sketch-copy"><p class="eyebrow">03 / Working notes</p><h2 id="sketch-title">Behind the lines<span>.</span></h2><p class="body-copy">Studies, experiments and the process behind finished work.</p></div>
+      <div class="sketch-grid"><div class="art-slot sketch-media"><div class="slot-label" aria-hidden="true"><span class="slot-cross">+</span><span>Study 01</span></div><img data-src="assets/sketchbook/study-01.jpg" alt="Sketchbook study one" hidden loading="lazy"></div><div class="art-slot sketch-media"><div class="slot-label" aria-hidden="true"><span class="slot-cross">+</span><span>Study 02</span></div><img data-src="assets/sketchbook/study-02.jpg" alt="Sketchbook study two" hidden loading="lazy"></div></div>
+    </section>
+    <div class="shell section closing-grid">
+      <section id="about" aria-labelledby="about-title"><p class="eyebrow">04 / Artist</p><h2 id="about-title">About the artist<span>.</span></h2><p class="body-copy">Raynbow-Ink is an independent artist and visual storyteller working across illustration, narrative and motion.</p></section>
+      <section id="contact" aria-labelledby="contact-title"><p class="eyebrow">05 / Contact</p><h2 id="contact-title">Get in touch<span>.</span></h2><p class="body-copy">Business contact details to be added.</p><!-- Replace the paragraph above with a real contact email or portfolio link. --></section>
+    </div>
+  </main>
+  <footer class="shell footer"><a class="brand" href="#home">RAYNBOW-INK</a><span>© Raynbow-Ink</span><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
