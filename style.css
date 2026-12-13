@@ -1,0 +1,50 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #181818;
+    color: #eeeeee;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    padding: 30px;
+    border-bottom: 1px solid #333333;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+nav a {
+    color: #cccccc;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: white;
+}
+
+section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 30px;
+    border-bottom: 1px solid #333333;
+}
+
+h1, h2 {
+    font-weight: 400;
+}
+
+p {
+    color: #aaaaaa;
+}
