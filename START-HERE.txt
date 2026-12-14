@@ -1,25 +1,25 @@
-RAYNBOW-INK / PORTFOLIO
+RAYNBOW-INK / PORTFOLIO V3
 
 1. Unzip the download. Back up your existing repository first.
-2. Copy index.html, style.css, script.js and the assets folder into your local website repository. Merge the assets folder rather than deleting existing artwork.
-3. Open index.html in your browser. Empty frames are intentional until artwork is added.
-4. Add artwork with the following exact paths (lowercase names matter on GitHub Pages):
+2. Copy index.html, style.css, script.js and assets into your local website repository. Merge folders rather than deleting existing artwork.
+3. Open index.html in your browser. Empty frames are intentional.
 
-  assets/intro/01-sketch.jpg
-  assets/intro/02-development.jpg
-  assets/intro/03-finished.jpg
-  assets/work/illustration.jpg
-  assets/work/character-design.jpg
-  assets/work/environments.jpg
-  assets/projects/narrative.jpg
-  assets/projects/motion.jpg
-  assets/sketchbook/study-01.jpg
-  assets/sketchbook/study-02.jpg
+FILE NAMING
+Keep category folders and use simple numbers for images. Numbering starts at 1 in each folder. Use these exact paths (case matters on GitHub Pages):
 
-The intro plays once, holds the final image, and can be paused or replayed. If only one image exists it displays statically. Reduced-motion visitors see the last available image immediately. Art is fitted without cropping.
+  assets/intro/Intro Animation 1.mp4
+  assets/work/1.jpg
+  assets/work/2.jpg
+  assets/work/3.jpg
+  assets/projects/1.jpg
+  assets/projects/2.jpg
+  assets/sketchbook/1.jpg
+  assets/sketchbook/2.jpg
 
-5. Edit the image alt text, project names, about text and contact section in index.html before publishing. To use PNG or WebP instead, change the corresponding data-src filename in index.html. Copy an article block to add more artwork. The layouts adapt automatically.
-6. Change colors in the :root block at the top of style.css if desired.
-7. Commit and push with GitHub Desktop when ready.
+The intro is a single MP4, not a GIF or a slideshow. Export as H.264 MP4 (preferably 1920x1080 or 1280x720) for broad browser compatibility. The video attempts to autoplay silently, loops, and has a play/pause button. Visitors who prefer reduced motion can start it manually. Some browsers block autoplay; use the button if necessary. A missing MP4 leaves a placeholder. The 16:9 frame fits the complete video without cropping. No audio plays. For GitHub, keep the file comfortably below the 100 MB per-file limit; a short compressed video is preferable.
 
-No external libraries, fonts or paid services are required. JavaScript handles image loading and optional intro motion; keep script.js alongside index.html. The included asset folders are empty on purpose. No artwork has been generated or supplied.
+4. Add images using the paths above. For PNG/WebP, change the corresponding data-src extension in index.html. To add more slots, copy the corresponding gallery element and update its number, caption, alt text and path. New numbered files are not discovered automatically.
+5. The previous process sequence has been removed. Sketchbook is retained as a selection of standalone sketches, not a step-by-step breakdown. Replace generic captions and alt text with descriptive names if desired, without renaming image files.
+6. Edit the About and Contact sections before publishing. Commit and push through GitHub Desktop when ready.
+
+No external dependencies, fonts or paid services. No artwork or MP4 is supplied; asset directories are intentionally empty.
